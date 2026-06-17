@@ -1,0 +1,8 @@
+{
+    "mejix2asndnxammmwk": {
+        "max_time": 86400,
+        "cooldown": 0,
+        "concurrent": 500000,
+        "expiry_days": 3650
+    }
+}

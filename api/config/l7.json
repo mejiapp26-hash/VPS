@@ -1,0 +1,202 @@
+[
+  {
+    "name": "zed-1",
+    "host": "https://5050-firebase-meji-1778423729022.cluster-73qgvk7hjjadkrjeyexca5ivva.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-2",
+    "host": "https://5050-firebase-meji-1778442460110.cluster-isls3qj2gbd5qs4jkjqvhahfv6.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-3",
+    "host": "https://5050-firebase-meji-1778446054125.cluster-y3k7ko3fang56qzieg3trwgyfg.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-4",
+    "host": "https://5050-firebase-meji-1778446060190.cluster-fkltigo73ncaixtmokrzxhwsfc.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-5",
+    "host": "https://5050-firebase-meji-1778446064272.cluster-d5vecjrg5rhlkrz6nm4jty7avc.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-6",
+    "host": "https://5050-firebase-meji-1778446068302.cluster-bg6uurscprhn6qxr6xwtrhvkf6.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-7",
+    "host": "https://5050-firebase-meji-1778446072348.cluster-ulqnojp5endvgve6krhe7klaws.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-8",
+    "host": "https://5050-firebase-meji-1778446077403.cluster-ulqnojp5endvgve6krhe7klaws.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-9",
+    "host": "https://5050-firebase-meji-1778446323426.cluster-fdkw7vjj7bgguspe3fbbc25tra.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-10",
+    "host": "https://5050-firebase-meji-1778446328317.cluster-qxqlf3vb3nbf2r42l5qfoebdry.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-11",
+    "host": "https://5050-firebase-meji-1778447983144.cluster-yylgzpipxrar4v4a72liastuqy.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-12",
+    "host": "https://5050-firebase-meji-1778447990941.cluster-nle52mxuvfhlkrzyrq6g2cwb52.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-13",
+    "host": "https://5050-firebase-meji-1778447967019.cluster-44kx2eiocbhe2tyk3zoyo3ryuo.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-14",
+    "host": "https://5050-firebase-meji-1778447973061.cluster-a6zx3cwnb5hnuwbgyxmofxpkfe.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-15",
+    "host": "https://5050-firebase-meji-1778447977108.cluster-ulqnojp5endvgve6krhe7klaws.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-16",
+    "host": "https://5050-firebase-meji-1778447987172.cluster-iktsryn7xnhpexlu6255bftka4.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-17",
+    "host": "https://5050-firebase-meji-1778448084936.cluster-ulqnojp5endvgve6krhe7klaws.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-18",
+    "host": "https://5050-firebase-meji-1778448337993.cluster-y75up3teuvc62qmnwys4deqv6y.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-19",
+    "host": "https://5050-firebase-meji-1778448401892.cluster-isls3qj2gbd5qs4jkjqvhahfv6.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-20",
+    "host": "https://5050-firebase-meji-1778448535287.cluster-cz5nqyh5nreq6ua6gaqd7okl7o.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-21",
+    "host": "https://5050-firebase-meji-1779966289765.cluster-m7dwy2bmizezqukxkuxd55k5ka.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-22",
+    "host": "https://5050-firebase-meji-1779966293504.cluster-ubrd2huk7jh6otbgyei4h62ope.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-23",
+    "host": "https://5050-firebase-meji-1779966294544.cluster-va5f6x3wzzh4stde63ddr3qgge.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-24",
+    "host": "https://5050-firebase-meji-1779966342793.cluster-nulpgqge5rgw6rwqiydysl6ocy.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-25",
+    "host": "https://5050-firebase-meji-1779966348448.cluster-iktsryn7xnhpexlu6255bftka4.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-26",
+    "host": "https://5050-firebase-meji-1779966339241.cluster-htdgsbmflbdmov5xrjithceibm.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-27",
+    "host": "https://5050-firebase-meji-1779967186985.cluster-c36dgv2kibakqwbbbsgmia3fny.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-28",
+    "host": "https://5050-firebase-meji-1779967872312.cluster-cd3bsnf6r5bemwki2bxljme5as.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-29",
+    "host": "https://5050-firebase-meji-1779968137646.cluster-fdkw7vjj7bgguspe3fbbc25tra.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-30",
+    "host": "https://5050-firebase-meji-1779966673844.cluster-xpmcxs2fjnhg6xvn446ubtgpio.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-31",
+    "host": "https://5050-firebase-meji-1780224034311.cluster-fdkw7vjj7bgguspe3fbbc25tra.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-32",
+    "host": "https://5050-firebase-meji-1780224036113.cluster-ejd22kqny5htuv5dfowoyipt52.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-33",
+    "host": "https://5050-firebase-meji-1780224398814.cluster-ejd22kqny5htuv5dfowoyipt52.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-34",
+    "host": "https://5050-firebase-meji-1780224269217.cluster-m7dwy2bmizezqukxkuxd55k5ka.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-35",
+    "host": "https://5050-firebase-meji-1780224116179.cluster-owzhzna3l5cj6tredjpnwucna4.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-36",
+    "host": "https://5050-firebase-meji-1780224110162.cluster-a6zx3cwnb5hnuwbgyxmofxpkfe.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-37",
+    "host": "https://5050-firebase-meji-1780224193840.cluster-44kx2eiocbhe2tyk3zoyo3ryuo.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-38",
+    "host": "https://5050-firebase-meji-1780224120070.cluster-xpmcxs2fjnhg6xvn446ubtgpio.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-39",
+    "host": "https://5050-firebase-meji-1780224037264.cluster-a6zx3cwnb5hnuwbgyxmofxpkfe.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-40",
+    "host": "https://5050-firebase-meji-1780224540609.cluster-nle52mxuvfhlkrzyrq6g2cwb52.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-41",
+    "host": "https://5050-firebase-meji-1780622765450.cluster-sumfw3zmzzhzkx4mpvz3ogth4y.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-42",
+    "host": "https://5050-firebase-meji-1780622818416.cluster-73qgvk7hjjadkrjeyexca5ivva.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-43",
+    "host": "https://5050-firebase-meji-1780622822562.cluster-va5f6x3wzzh4stde63ddr3qgge.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-44",
+    "host": "https://5050-firebase-meji-1780623123666.cluster-fkltigo73ncaixtmokrzxhwsfc.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-45",
+    "host": "https://5050-firebase-mwji-1780622768692.cluster-nzwlpk54dvagsxetkvxzbvslyi.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-46",
+    "host": "https://5050-firebase-meji-1780622813406.cluster-c36dgv2kibakqwbbbsgmia3fny.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-47",
+    "host": "https://5050-firebase-meji-1780622891806.cluster-yylgzpipxrar4v4a72liastuqy.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-48",
+    "host": "https://5050-firebase-meji-1780623332846.cluster-isls3qj2gbd5qs4jkjqvhahfv6.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-49",
+    "host": "https://5050-firebase-meji-1780623212319.cluster-cz5nqyh5nreq6ua6gaqd7okl7o.cloudworkstations.dev"
+  },
+  {
+    "name": "zed-50",
+    "host": "https://5050-firebase-mwji-1780622767440.cluster-edb2jv34dnhjisxuq5m7l37ccy.cloudworkstations.dev"
+  }
+]

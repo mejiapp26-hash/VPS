@@ -1,0 +1,39 @@
+{
+    "Layer 7": {
+        "hfree": {
+            "command": "./hget {host} {time} 10000",
+            "userbot": true,
+            "external": true,
+            "bots": true,
+            "l7srv": true
+        },
+        "hget": {
+            "command": "./hget {host} {time} 30000",
+            "userbot": false,
+            "external": true,
+            "bots": true,
+            "l7srv": true
+        },
+        "hrax": {
+            "command": "./hget {host} {time} 10000",
+            "userbot": false,
+            "external": true,
+            "bots": true,
+            "l7srv": true
+        },
+        "hlegit": {
+            "command": "./hget {host} {time} 10000",
+            "userbot": false,
+            "external": true,
+            "bots": true,
+            "l7srv": true
+        },
+        "hbrow": {
+            "command": "node hbrow {host} {time} 30 {slot} 1",
+            "userbot": false,
+            "external": false,
+            "bots": true,
+            "l7srv": false
+        }
+    }
+}
